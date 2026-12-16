@@ -1,0 +1,47 @@
+# # # Supabase
+# # .branches
+# # .temp
+
+# # # dotenvx
+# # .env.keys
+# # .env.local
+# # .env.*.local
+
+
+# # Environment variables and secrets
+# .env
+# .env.*
+# !.env.example
+
+# # Dependencies
+# node_modules/
+
+# # Production build
+# dist/
+
+# # Local files
+# .DS_Store
+# *.local
+
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
